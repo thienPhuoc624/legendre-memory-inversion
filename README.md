@@ -20,10 +20,10 @@ Our approach combines **Legendre spatial dimensional reduction** and **Tikhonov 
 
 We approximate the solution using a truncated tensor-product Legendre expansion:
 
-$$
+```math
 u(x,t)\approx\sum_{\mathbf n\preceq\mathbf N}
 u_{\mathbf n}(t)\Phi_{\mathbf n}(x).
-$$
+```
 
 This transforms the original PDE into a **finite-dimensional system of integro-differential equations**, providing:
 
@@ -34,9 +34,9 @@ This transforms the original PDE into a **finite-dimensional system of integro-d
 
 We solve the reduced inverse problem through regularized least squares:
 
-$$
-\min_{U(T)=U_T^\delta}\left\{ |\mathcal L_N U|_{L^2(0,T)}^2 + \varepsilon|U|_{H^2(0,T)}^2 \right\}.
-$$
+```math
+\min_{U(T)=U_T^\delta}\left\{ \lVert\mathcal L_N U\rVert_{L^2(0,T)}^2 + \varepsilon\lVert U\rVert_{H^2(0,T)}^2 \right\}.
+```
 
 The $H^2$ penalty stabilizes reconstruction while preserving the prescribed terminal coefficients. For a fixed Legendre truncation order, the paper establishes convergence to the finite-dimensional minimum-norm solution under suitable regularization conditions.
 
